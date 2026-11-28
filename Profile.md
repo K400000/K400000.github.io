@@ -1,4 +1,4 @@
-![Profile](./myprofile.png)
+![Profile](./image/myprofile.png)
 
 ## Name
 - Mr.Supasin Khamphayae
