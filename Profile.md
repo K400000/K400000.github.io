@@ -1,4 +1,4 @@
-![Profile](https://avatars.githubusercontent.com/u/156777764?v=4)
+![Profile](./myprofile.png)
 
 ## Name
 - Mr.Supasin Khamphayae
