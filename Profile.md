@@ -19,19 +19,3 @@
     * Role: **Club Lead** for the **[Cyber Geek Club](https://www.instagram.com/cybergeekclub.src/)** (2026).
 
 ---
-
-**Languages**
-<br>
-<img src="https://skillicons.dev/icons?i=ts,js,python,java&theme=light" alt="Languages" />
-
-**Frontend & Web Development**
-<br>
-<img src="https://skillicons.dev/icons?i=svelte,vue,html,css,bootstrap&theme=light" alt="Frontend" />
-
-**Backend & Database**
-<br>
-<img src="https://skillicons.dev/icons?i=express,nodejs,postgres&theme=light" alt="Backend & DB" />
-
-**Tools & Environment**
-<br>
-<img src="https://skillicons.dev/icons?i=git,vscode,postman&theme=light" alt="Tools" />
