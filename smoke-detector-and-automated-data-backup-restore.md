@@ -1,7 +1,7 @@
 # Security Controls in Daily Life
 
 ## สมาชิกกลุ่ม (Group Members) & สามารถกดที่ชื่อและจะ link ไปหา github page ของแต่ละคนเลยครับ
-1. [นายสุพศิน ตำพะแย รหัสนิสิต 6730200359](https://github.com/K400000/K400000.github.io/blob/main/smoke-detector-and-automated-data-backup-restore.md)
+1. [นายสุพศิน ตำพะแย 6730200359](https://github.com/K400000/K400000.github.io/blob/main/smoke-detector-and-automated-data-backup-restore.md)
 2. [นายกิตติชัย กุลจารุหิรัณย์ 6730200421](https://github.com/kittikul00/kittikul00.github.io/blob/main/smoke-detector-and-automated-data-backup-restore.mdsmoke-detector-and-automated-data-backup-restore.md)
 3. [นายปิยกร คชานนท์ 6730200227](https://github.com/Shiseko/Shiseko.github.io/blob/main/smoke-detector-and-automated-data-backup-restore.md)
 4. [นายมาวิน บุญศรี 6730200308](https://github.com/Mawinbosri/Mawinbosri.github.io/blob/main/smoke-detector-and-automated-data-backup-restore.md)
