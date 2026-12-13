@@ -6,6 +6,8 @@
 3. [นายปิยกร คชานนท์ 6730200227]()
 4. [นายมาวิน บุญศรี 6730200308]()
 
+![GroupWork](./image/security_control_group.jpg)
+
 ---
 ## 1. Smoke Detector (เครื่องตรวจจับควันไฟ)
 
