@@ -23,7 +23,7 @@
 | `supasin` | Windows PowerShell (Windows) | `pts/0` | `10.64.36.152` |
 | `kittichai` | Git Bash (Windows) | `pts/1` | `10.64.39.92` |
 | `piyakorn` | PuTTY (Windows) | `pts/2` | `10.64.37.67` |
-| `mawin` | Termius (iOS / Android) | `pts/3` | `10.64.37.94` |
+| `mawin` | Termius (iOS) | `pts/3` | `10.64.37.94` |
 
 ---
 
@@ -90,9 +90,12 @@ who
 
 ## สมาชิกในกลุ่ม
 
+## สมาชิกในกลุ่ม
+
 | ลำดับ | ชื่อ-นามสกุล | รหัสนิสิต | Let's Collab |
 | :---: | :--- | :---: | :--- |
-| 1 | `Supasin Khamphayae` | `6730200359` | ![User 1 SSH](http://k400000.github.io/Lets-Collab) |
-| 2 | `Piyakorn Kachanont` | `6730200227` | ![User 2 SSH](http://kittikul00.github.io/Lets-Collab) |
-| 3 | `Mawin Boonsri` | `6730200308` | ![User 3 SSH](http://Shiseko.github.io/Lets-Collab) |
-| 4 | `Kittichai Kuljaruhiran` | `6730200421` | ![User 4 SSH](http://Mawinbosri.github.io/Lets-Collab) |
+| 1 | Supasin Khamphayae | 6730200359 | [Let's Collab](https://k400000.github.io/Lets-Collab) |
+| 2 | Piyakorn Kachanont | 6730200227 | [Let's Collab](https://Shiseko.github.io/Lets-Collab) |
+| 3 | Mawin Boonsri | 6730200308 | [Let's Collab](https://Mawinbosri.github.io/Lets-Collab) |
+| 4 | Kittichai Kuljaruhiran | 6730200421 | [Let's Collab](https://kittikul00.github.io/Lets-Collab) |
+
