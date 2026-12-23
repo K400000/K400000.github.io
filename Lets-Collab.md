@@ -72,16 +72,19 @@ who
 ---
 
 ## ผลลัพธ์
-1. supasin Windows PowerShell (Windows)
+1 supasin Windows PowerShell (Windows)
 
 ![lc powershell](./image/lc_powershell.png)
-2. kittichai Git Bash (Windows)
+
+2 kittichai Git Bash (Windows)
 
 ![lc gitbash](./image/lc_gitbash.png)
-3. piyakorn PuTTY (Windows)
+
+3 piyakorn PuTTY (Windows)
 
 ![lc putty](./image/lc_putty.png)
-4. mawin Termius (iOS)
+
+4 mawin Termius (iOS)
 
 ![lc termius](./image/lc_termius.png)
 
