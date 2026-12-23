@@ -69,8 +69,6 @@ whoami
 who
 ```
 
-![Create online](./image/checkonline.png)
-
 ---
 
 ## ผลลัพธ์
